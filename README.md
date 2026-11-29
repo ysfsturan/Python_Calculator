@@ -1,5 +1,8 @@
 # 🧮 Python Calculator
 
+[![Python 3](https://img.shields.io/badge/Python-3-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 Python'da temel programlama pratiği için yazılmış, ek kütüphane gerektirmeyen basit bir konsol hesap makinesi.  
 *(A simple, dependency-free Python console calculator built for practicing programming fundamentals.)*
 
@@ -29,3 +32,7 @@ Testleri çalıştırmak için:
 ```bash
 python -m unittest test_calculator.py -v
 ```
+
+## 📜 Lisans / License
+
+Bu proje [MIT License](LICENSE) altında lisanslanmıştır.
